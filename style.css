@@ -1,0 +1,70 @@
+body{
+  font-family:'Segoe UI', Arial, Helvetica, sans-serif, Verdana, sans-serif;
+  font-size: 150%;
+}
+header{
+  background-color:peachpuff;
+}
+nav{
+  display: inline-block
+  width: 80%;
+}
+nav{
+  position: relative;
+  padding: 20px 0;
+}
+nav ul{
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+nav ul li{
+    display: inline-block;
+    padding: 0 20px;
+}
+nav img{
+    position: absolute;
+    top: 10px;
+    right: 50px;
+    width: 10%
+}
+main{
+  display: grid;
+  grid-template-columns: 50% 50%;
+  justify-content: center;
+}
+footer{
+  background-color: burlywood;
+}
+nav ul{
+  text-align: center;
+  list-style: none;
+  padding: 0;
+  display: inline-block;
+}
+h1{
+  text-align: center;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-style: italic;
+  color: darkblue;
+}
+p{
+  line-height: 1.5;
+}
+nav img{
+    width: 10%;
+}
+.grid{
+    display: grid;
+    grid-template-columns: 40% 40%;
+}
+.grid img{
+     width: 100%;
+}
+.flex{
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     align-items: center;
+     row-gap: 20px;
+}
